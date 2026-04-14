@@ -1,0 +1,54 @@
+package Latihan;
+
+import java.util.Scanner;
+
+public class Latihan1 {
+    public static void main(String args[]){
+    Scanner input = new Scanner(System.in); 
+
+    double kehadiran, totalNilai;
+    char grade = 0;
+    int validasi;
+      System.out.print("input jumlah kehadiran : ");
+      kehadiran = input.nextDouble();
+      
+      System.out.print("Total nilai : ");
+      totalNilai = input.nextDouble();
+      
+      if(totalNilai >= 80){
+          grade = 'A';
+                    
+      }else if( totalNilai >=70){
+          grade ='B';
+          
+      }else if ( totalNilai >= 60){
+          grade ='C';
+          
+      }else if(totalNilai >= 55){
+          grade = 'D';
+          
+      }else if(totalNilai >= 55){
+        grade = 'E';
+    }else{
+          System.out.println("ini gimana ceritanya lu dapet Nilai Segini? Ngulang aja udah ngulang");
+      }
+      validasi = 21*75/100;
+      
+      if(kehadiran >= validasi){
+          System.out.println("Nilai : "+totalNilai);
+          System.out.println("Grade : "+grade);
+          
+      }else{}
+      if(totalNilai >= 55){
+          totalNilai = 55;
+          grade ='D';
+          System.out.println("Nilai : "+totalNilai);
+          System.out.println("Grade : "+grade);
+          } else{
+              System.out.println("Nilai: " + totalNilai);
+              System.out.println("Grade: E");
+          }
+      
+    }
+    
+}
